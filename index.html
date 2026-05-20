@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Boutique | Modern Skincare</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">GLOW</div>
+        <nav class="nav-links">
+            <a href="#shop">Shop</a>
+            <a href="#about">Our Philosophy</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-cart">
+            <a href="#cart">Cart (0)</a>
+        </div>
+    </header>
+
+    <main>
+<section class="hero">
+    <div class="hero-text-wrapper">
+        <div class="hero-content">
+            <span class="hero-tagline">Nourish your skin</span>
+            <h1 class="hero-header">Honor your ritual.</h1>
+            <p>Minimalist skincare crafted with clean, organic botanical extracts for a radiant, natural glow.</p>
+            <a href="#shop" class="btn hero-btn">Explore the Collection</a>
+        </div>
+    </div>
+    <div class="hero-image-wrapper">
+        <img src="Gemini_Generated_Image_6dfm9r6dfm9r6dfm.png" alt="Beautiful woman with deep dark chocolate skin enjoying a skincare ritual" class="hero-image">
+    </div>
+
+</section>
+    </main>
+        <section id="shop" class="products-section">
+            <div class="section-title-container">
+                <h2>Featured Rituals</h2>
+                <p class="section-subtitle">Intentionally formulated, deeply nourishing daily essentials.</p>
+            </div>
+            
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&q=80&w=600" alt="Botanical Cleansing Oil">
+                        <span class="badge">Best Seller</span>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Botanical Cleansing Oil</h3>
+                        <p class="product-category">Purify & Hydrate</p>
+                        <p class="product-price">$38.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=600" alt="Resurfacing Exfoliant Serum">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Resurfacing Serum</h3>
+                        <p class="product-category">AHA + Glow Complex</p>
+                        <p class="product-price">$45.00</p>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <div class="product-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&q=80&w=600" alt="Bakuchiol Velvet Moisturizer">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Velvet Moisturizer</h3>
+                        <p class="product-category">Bakuchiol Plant Retinol</p>
+                        <p class="product-price">$52.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="about" class="philosophy-section">
+            <div class="philosophy-container">
+                
+                <div class="philosophy-image">
+                    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&q=80&w=800" alt="Natural Skincare Ingredients">
+                </div>
+
+                <div class="philosophy-text-box">
+                    <span class="tagline">Our Philosophy</span>
+                    <h2>Conscious beauty, rooted in nature.</h2>
+                    <p>We believe that skincare is a form of self-respect. Every formula we brew is meticulously crafted in small batches using responsibly sourced, cold-pressed botanical extracts and bio-active nutrients.</p>
+                    <p>No synthetic fillers. No synthetic fragrances. Just raw, vibrant plant intelligence working in harmony with your skin's natural ecosystem.</p>
+                    <a href="#about" class="text-link">Read Our Ingredient Promise &rarr;</a>
+                </div>
+
+            </div>
+        </section>
+        <section id="contact" class="contact-section">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Visit the Oasis</h2>
+                    <p class="contact-desc">Have a question about our botanical blends, or want to book a bespoke facial ritual? Reach out and our team will guide you.</p>
+                    
+                    <div class="info-details">
+                        <div class="info-item">
+                            <h4>Boutique Location</h4>
+                            <p>124 Serenity Way, Suite A<br>San Francisco, CA 94103</p>
+                        </div>
+                        <div class="info-item">
+                            <h4>Hours</h4>
+                            <p>Mon - Sat: 10:00am — 6:00pm<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="boutique-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" required placeholder="Evelyn Bennett">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="evelyn@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Inquiry Type</label>
+                            <select id="subject">
+                                <option value="product">Product Question</option>
+                                <option value="booking">Book a Facial Appointment</option>
+                                <option value="wholesale">Wholesale / Partnership</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="How can we help you glow today?"></textarea>
+                        </div>
+                        <button type="submit" class="btn form-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-newsletter">
+                <h3>Join the Ritual</h3>
+                <p>Subscribe to receive minimalist skincare guides, early product launches, and 10% off your first order.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-nav">
+                <div class="footer-column">
+                    <h4>Explore</h4>
+                    <a href="#shop">Shop All</a>
+                    <a href="#about">Our Story</a>
+                    <a href="#contact">Bookings</a>
+                </div>
+
+                <div class="footer-column">
+        <h4>Assistance</h4>
+        <a href="#contact">Shipping & Returns</a>
+        <a href="#contact">FAQ</a>
+        <a href="#contact">Contact Us</a>
+    </div>
+                <div class="footer-column">
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">Pinterest</a>
+                    <a href="#">Journal</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 GLOW Boutique. All Rights Reserved. Designed with intent.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
